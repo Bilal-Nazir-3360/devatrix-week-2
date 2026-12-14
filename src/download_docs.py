@@ -14,7 +14,9 @@ manifest = []
 
 for name in pages:
     url = f"https://git-scm.com/docs/{name}"
-    html = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0"}).text
+    response = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+    response.encoding = "utf-8"
+    html = response.text
     soup = BeautifulSoup(html, "html.parser")
 
     lines = []

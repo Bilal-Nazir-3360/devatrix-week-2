@@ -1,0 +1,50 @@
+[
+  {
+    "id": "d1",
+    "question": "What kinds of differences does git status display?",
+    "expected_source": "git-status",
+    "supported": true
+  },
+  {
+    "id": "d2",
+    "question": "How can I get git status output that is easy for scripts to parse?",
+    "expected_source": "git-status",
+    "supported": true
+  },
+  {
+    "id": "d3",
+    "question": "In what order does git log show commits by default?",
+    "expected_source": "git-log",
+    "supported": true
+  },
+  {
+    "id": "d4",
+    "question": "What does the three dot notation between two commits mean in git log?",
+    "expected_source": "git-log",
+    "supported": true
+  },
+  {
+    "id": "d5",
+    "question": "How do I list both local and remote branches?",
+    "expected_source": "git-branch",
+    "supported": true
+  },
+  {
+    "id": "d6",
+    "question": "How can I list only the branches that contain a specific commit?",
+    "expected_source": "git-branch",
+    "supported": true
+  },
+  {
+    "id": "d7",
+    "question": "How do I undo my last commit?",
+    "expected_source": null,
+    "supported": false
+  },
+  {
+    "id": "d8",
+    "question": "How do I create a pull request on GitHub?",
+    "expected_source": null,
+    "supported": false
+  }
+]
