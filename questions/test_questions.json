@@ -1,0 +1,37 @@
+[
+  {
+    "id": "t1",
+    "question": "How do I make git status show how many entries are stashed?",
+    "expected_source": "git-status",
+    "supported": true,
+    "keyword": "stashed away"
+  },
+  {
+    "id": "t2",
+    "question": "How can git log keep following a file's history after it was renamed?",
+    "expected_source": "git-log",
+    "supported": true,
+    "keyword": "beyond renames"
+  },
+  {
+    "id": "t3",
+    "question": "What does the merged option do when listing branches?",
+    "expected_source": "git-branch",
+    "supported": true,
+    "keyword": "merged into the named commit"
+  },
+  {
+    "id": "t4",
+    "question": "How do I delete a branch I no longer need?",
+    "expected_source": null,
+    "supported": false,
+    "keyword": null
+  },
+  {
+    "id": "t5",
+    "question": "How do I set up SSH keys for GitHub?",
+    "expected_source": null,
+    "supported": false,
+    "keyword": null
+  }
+]
