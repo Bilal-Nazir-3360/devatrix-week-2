@@ -70,7 +70,39 @@ Run the final test on the 5 held-out questions:
 python src/run_test.py
 ```
 
+`src/practice.py` is the small practice script from the brief (three paragraphs, top 2 retrieval, then an answer).
+
 The vector index is built in memory each run, so there is no index folder to rebuild.
+
+## Sample outputs
+
+Answerable question:
+
+```
+Ask a question: In what order does git log show commits by default?
+
+Retrieved: ['git-log#1', 'git-log#3', 'git-branch#3', 'git-log#2']
+Top score: 0.667
+Status: answered
+
+Answer:
+In reverse chronological order by default [git-log#1].
+
+Citations: ['git-log#1']
+```
+
+Unsupported question (refused without calling the model):
+
+```
+Ask a question: How do I undo my last commit?
+
+Retrieved: ['git-log#1', 'git-log#3', 'git-log#2', 'git-branch#3']
+Top score: 0.36
+Status: refused
+
+Answer:
+Not enough information
+```
 
 ## Retrieval comparison (8 development questions)
 
@@ -112,7 +144,7 @@ Retrieval found the expected page and answer phrase for all 3 answerable questio
 
 ## Known limits and remaining risks
 
-1. The downloader keeps only paragraph text, so command names and option flags (for example the actual flag names) are lost. "How do I" questions can get vague answers or refusals. Fixing the downloader to keep code elements is the first thing to improve.
+1. The downloader keeps only paragraph text, so command names and option flags are lost. "How do I" questions can get vague answers or refusals. Fixing the downloader to keep code elements is the first thing to improve.
 2. The refusal rule depends on similarity scores. t4 is a question on a nearby topic and scored 0.374, not far below the 0.45 threshold. A related unsupported question could pass the threshold and then depend on the model refusing correctly.
 3. Small evaluation sets (6 and 3 answerable questions), so one question changes a score a lot.
 4. Only three short excerpts are indexed, so many valid Git questions will be refused.
