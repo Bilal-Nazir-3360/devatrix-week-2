@@ -1,0 +1,23 @@
+[
+  {
+    "source_id": "git-status",
+    "url": "https://git-scm.com/docs/git-status",
+    "section": "DESCRIPTION and OPTIONS (excerpt)",
+    "retrieved": "2026-12-14",
+    "file": "git-status.txt"
+  },
+  {
+    "source_id": "git-log",
+    "url": "https://git-scm.com/docs/git-log",
+    "section": "DESCRIPTION and OPTIONS (excerpt)",
+    "retrieved": "2026-12-14",
+    "file": "git-log.txt"
+  },
+  {
+    "source_id": "git-branch",
+    "url": "https://git-scm.com/docs/git-branch",
+    "section": "DESCRIPTION and OPTIONS (excerpt)",
+    "retrieved": "2026-12-14",
+    "file": "git-branch.txt"
+  }
+]
