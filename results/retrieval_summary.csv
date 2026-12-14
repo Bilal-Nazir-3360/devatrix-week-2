@@ -1,0 +1,5 @@
+chunk_size,top_k,source_hits,top1_hits,keyword_hits,lowest_supported_score,highest_unsupported_score
+300,2,6/6,5/6,6/6,0.555,0.404
+300,4,6/6,5/6,6/6,0.555,0.404
+600,2,6/6,6/6,5/6,0.534,0.36
+600,4,6/6,6/6,6/6,0.534,0.36

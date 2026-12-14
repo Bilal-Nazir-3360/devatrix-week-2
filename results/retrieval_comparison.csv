@@ -1,0 +1,33 @@
+chunk_size,top_k,question_id,expected_source,retrieved_chunks,source_found,top1_correct,keyword_found,top_score
+300,2,d1,git-status,git-log#5 | git-status#1,True,False,True,0.603
+300,2,d2,git-status,git-status#3 | git-status#2,True,True,True,0.555
+300,2,d3,git-log,git-log#1 | git-log#5,True,True,True,0.691
+300,2,d4,git-log,git-log#5 | git-log#2,True,True,True,0.645
+300,2,d5,git-branch,git-branch#1 | git-branch#2,True,True,True,0.618
+300,2,d6,git-branch,git-branch#3 | git-log#3,True,True,True,0.667
+300,2,d7,,git-log#5 | git-log#6,,,,0.404
+300,2,d8,,git-status#2 | git-log#6,,,,0.317
+300,4,d1,git-status,git-log#5 | git-status#1 | git-status#5 | git-status#2,True,False,True,0.603
+300,4,d2,git-status,git-status#3 | git-status#2 | git-status#5 | git-log#6,True,True,True,0.555
+300,4,d3,git-log,git-log#1 | git-log#5 | git-log#2 | git-log#3,True,True,True,0.691
+300,4,d4,git-log,git-log#5 | git-log#2 | git-log#3 | git-log#4,True,True,True,0.645
+300,4,d5,git-branch,git-branch#1 | git-branch#2 | git-branch#6 | git-branch#3,True,True,True,0.618
+300,4,d6,git-branch,git-branch#3 | git-log#3 | git-log#1 | git-log#6,True,True,True,0.667
+300,4,d7,,git-log#5 | git-log#6 | git-log#1 | git-branch#4,,,,0.404
+300,4,d8,,git-status#2 | git-log#6 | git-log#5 | git-status#1,,,,0.317
+600,2,d1,git-status,git-status#1 | git-status#2,True,True,True,0.534
+600,2,d2,git-status,git-status#2 | git-status#1,True,True,True,0.611
+600,2,d3,git-log,git-log#1 | git-log#3,True,True,True,0.667
+600,2,d4,git-log,git-log#2 | git-log#3,True,True,True,0.607
+600,2,d5,git-branch,git-branch#1 | git-branch#3,True,True,True,0.601
+600,2,d6,git-branch,git-branch#3 | git-log#1,True,True,False,0.623
+600,2,d7,,git-log#1 | git-log#3,,,,0.36
+600,2,d8,,git-log#3 | git-branch#3,,,,0.328
+600,4,d1,git-status,git-status#1 | git-status#2 | git-log#3 | git-status#3,True,True,True,0.534
+600,4,d2,git-status,git-status#2 | git-status#1 | git-log#3 | git-log#1,True,True,True,0.611
+600,4,d3,git-log,git-log#1 | git-log#3 | git-branch#3 | git-log#2,True,True,True,0.667
+600,4,d4,git-log,git-log#2 | git-log#3 | git-log#1 | git-branch#2,True,True,True,0.607
+600,4,d5,git-branch,git-branch#1 | git-branch#3 | git-log#1 | git-log#2,True,True,True,0.601
+600,4,d6,git-branch,git-branch#3 | git-log#1 | git-branch#2 | git-log#2,True,True,True,0.623
+600,4,d7,,git-log#1 | git-log#3 | git-log#2 | git-branch#3,,,,0.36
+600,4,d8,,git-log#3 | git-branch#3 | git-status#1 | git-log#1,,,,0.328
