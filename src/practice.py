@@ -66,7 +66,7 @@ if not api_key:
     raise SystemExit
 
 client = genai.Client(api_key=api_key)
-model_name = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+model_name = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
 try:
     response = client.models.generate_content(model=model_name, contents=prompt)
