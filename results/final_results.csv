@@ -1,0 +1,6 @@
+question_id,question,supported,retrieved_chunks,top_score,status,answer,citations,retrieval_ok,citation_supports_answer,behavior_ok,answer_correct_manual,error
+t1,How do I make git status show how many entries are stashed?,True,git-status#1 | git-log#3 | git-status#2 | git-status#3,0.533,refused,Not enough information,,True,False,False,,
+t2,How can git log keep following a file's history after it was renamed?,True,git-log#3 | git-status#2 | git-status#1 | git-log#1,0.539,answered,"To continue listing the history of a file beyond renames, you can use the option that works only for a single file [git-log#3].",git-log#3,True,True,True,,
+t3,What does the merged option do when listing branches?,True,git-branch#2 | git-branch#3 | git-branch#1 | git-log#2,0.535,answered,"With --merged, only branches merged into the named commit will be listed [git-branch#2].",git-branch#2,True,True,True,,
+t4,How do I delete a branch I no longer need?,False,git-branch#3 | git-branch#2 | git-status#1 | git-log#3,0.374,refused,Not enough information,,,,True,,
+t5,How do I set up SSH keys for GitHub?,False,git-log#3 | git-branch#3 | git-status#1 | git-branch#2,0.238,refused,Not enough information,,,,True,,

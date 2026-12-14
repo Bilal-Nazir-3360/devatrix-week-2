@@ -1,0 +1,84 @@
+{
+  "config": {
+    "chunk_size": 600,
+    "top_k": 4,
+    "min_score": 0.45
+  },
+  "results": [
+    {
+      "question_id": "t1",
+      "question": "How do I make git status show how many entries are stashed?",
+      "supported": true,
+      "retrieved_chunks": "git-status#1 | git-log#3 | git-status#2 | git-status#3",
+      "top_score": 0.533,
+      "status": "refused",
+      "answer": "Not enough information",
+      "citations": "",
+      "retrieval_ok": true,
+      "citation_supports_answer": false,
+      "behavior_ok": false,
+      "answer_correct_manual": "",
+      "error": ""
+    },
+    {
+      "question_id": "t2",
+      "question": "How can git log keep following a file's history after it was renamed?",
+      "supported": true,
+      "retrieved_chunks": "git-log#3 | git-status#2 | git-status#1 | git-log#1",
+      "top_score": 0.539,
+      "status": "answered",
+      "answer": "To continue listing the history of a file beyond renames, you can use the option that works only for a single file [git-log#3].",
+      "citations": "git-log#3",
+      "retrieval_ok": true,
+      "citation_supports_answer": true,
+      "behavior_ok": true,
+      "answer_correct_manual": "",
+      "error": ""
+    },
+    {
+      "question_id": "t3",
+      "question": "What does the merged option do when listing branches?",
+      "supported": true,
+      "retrieved_chunks": "git-branch#2 | git-branch#3 | git-branch#1 | git-log#2",
+      "top_score": 0.535,
+      "status": "answered",
+      "answer": "With --merged, only branches merged into the named commit will be listed [git-branch#2].",
+      "citations": "git-branch#2",
+      "retrieval_ok": true,
+      "citation_supports_answer": true,
+      "behavior_ok": true,
+      "answer_correct_manual": "",
+      "error": ""
+    },
+    {
+      "question_id": "t4",
+      "question": "How do I delete a branch I no longer need?",
+      "supported": false,
+      "retrieved_chunks": "git-branch#3 | git-branch#2 | git-status#1 | git-log#3",
+      "top_score": 0.374,
+      "status": "refused",
+      "answer": "Not enough information",
+      "citations": "",
+      "retrieval_ok": "",
+      "citation_supports_answer": "",
+      "behavior_ok": true,
+      "answer_correct_manual": "",
+      "error": ""
+    },
+    {
+      "question_id": "t5",
+      "question": "How do I set up SSH keys for GitHub?",
+      "supported": false,
+      "retrieved_chunks": "git-log#3 | git-branch#3 | git-status#1 | git-branch#2",
+      "top_score": 0.238,
+      "status": "refused",
+      "answer": "Not enough information",
+      "citations": "",
+      "retrieval_ok": "",
+      "citation_supports_answer": "",
+      "behavior_ok": true,
+      "answer_correct_manual": "",
+      "error": ""
+    }
+  ]
+}
